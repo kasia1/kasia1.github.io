@@ -9,15 +9,12 @@ order: 000
 Katarzyna "Kasia" Bryc
 (pronunciation guide: /ˈkaɕa/[wiki][kasia-pronounce])
 
-I am a statistical geneticist, with deep expertise in population genetics, data analysis and algorithm development, and a commitment to leveraging genetic diversity in research with the aim of reducing health disparities.
+I am a genomics strategy leader with deep expertise in whole-genome sequencing, statistical genetics, and machine learning who builds and scales scientific programs from strategy through discovery and launch.  I set the vision and roadmap, align scientific, tech, product, and operations teams around shared priorities, and make the key scientific decisions, from study design to the results delivered to participants or manuscript submission.  My track record includes R&D for ancestry products for a database of 14M people, managing multi-institution collaborations leading to high-profile publications, and a grassroots feline genomics program that has grown to 26,000+ cats and 2,500+ sequenced genomes.
 
-I have been the recipient of an NIH [SBIR Phase I grant][sbir], and an NIH Ruth L. Kirschstein National Research Service Award, and developed numerous algorithms as products and patent applications. I build teams and drive interdisciplinary collaboration; I have developed research surveys and optimized data collection, and worked closely with partners in Engineering, Design, Communications, and Marketing to launch impactful products. I am an advocate for diversity in all stages of research and product development. 
-
-From March 2014 to June 2023 I worked on the Research, Product, and R&D teams
-at [23andMe][23andme]. Previously, I was a Postdoctoral Research Fellow at [Harvard Medical
-School][harvard-genetics] with [David Reich][reich]. I
+I am currently a Director of Research at Darwin's Ark, a community science nonprofit seeking to catalyze genetic research in canines and felines. From March 2014 to June 2023 I worked on the Research, Product, and R&D teams at [23andMe][23andme]. In my early career, I was a Postdoctoral Research Fellow at [Harvard Medical
+School][harvard-genetics] with [David Reich][reich], and worked on algorithms to glean insights from the Denisovan genome. I 
 received M.S. and Ph.D. degrees in [Biometry][cornell-biometry] at Cornell under [Carlos
-Bustamante][bustamante] and a B.A. from Stanford in [M&CS][stanford-mcs].
+Bustamante][bustamante] and a B.A. from Stanford in [M&CS][stanford-mcs] focused methods for deconvoluting admixture in African Americans and Hispanic/Latino populations.
 
 Read more about my [research](/research/).
 
